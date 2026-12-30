@@ -1,0 +1,17 @@
+{
+	"geode": "6.2.0",
+	"gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+	"version": "v1.0.0",
+	"id": "broder.demon-diary",
+	"name": "Demon Diary",
+	"developer": "Broder",
+	"description": "Saves the date, attempts and time for every demon you beat.",
+	"resources": {
+		"sprites": ["resources/*.png"]
+	},
+	"settings": {
+		"show-old": { "type": "bool", "name": "Show older demons", "description": "Also lists demons you beat before you installed the mod. These have no date.", "default": true },
+		"notify": { "type": "bool", "name": "Message on new demon", "default": true },
+		"date-format": { "type": "string", "name": "Date format", "default": "31/12/2026", "one-of": ["31/12/2026", "12/31/2026", "2026-12-31"] }
+	}
+}
